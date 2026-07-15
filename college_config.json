@@ -1,0 +1,26 @@
+{
+  "college_name": "NSRIT",
+  "sections": [
+    {"name": "CSE-A", "strength": 60},
+    {"name": "CSE-B", "strength": 58},
+    {"name": "CSE-C", "strength": 62},
+    {"name": "CSE-D", "strength": 55},
+    {"name": "CSM", "strength": 50},
+    {"name": "CSD", "strength": 48}
+  ],
+  "labs": [
+    {"room_id": "LAB1", "capacity": 65},
+    {"room_id": "LAB2", "capacity": 65}
+  ],
+  "classrooms": [
+    {"room_id": "CR1", "capacity": 70},
+    {"room_id": "CR2", "capacity": 65},
+    {"room_id": "CR3", "capacity": 60},
+    {"room_id": "CR4", "capacity": 60},
+    {"room_id": "CR5", "capacity": 55},
+    {"room_id": "CR6", "capacity": 55}
+  ],
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "slots": ["9-10", "10-11", "11-12", "1-2", "2-3", "3-4"],
+  "lab_sessions_per_section_per_week": 2
+}
