@@ -1,0 +1,11 @@
+Lab_ID,Lab_Name,Building,Floor,Capacity,Systems,Projector,Internet,Lab_Assistant,Current_Subject,Current_Faculty,Status,Next_Class
+LAB001,Python Lab,Academic Block C,1,60,60,Yes,Yes,Mr. Rajesh,Python Programming,Dr. Kavitha Devi,Occupied,Machine Learning Lab
+LAB002,AI Lab,Academic Block D,1,50,50,Yes,Yes,Mr. Suresh,Deep Learning,Dr. Anitha Sharma,Occupied,NLP Lab
+LAB003,DBMS Lab,Academic Block C,1,45,45,Yes,Yes,Mr. Ravi,DBMS,Dr. Sandeep Reddy,Available,SQL Lab
+LAB004,Networking Lab,Academic Block B,2,40,40,Yes,Yes,Mr. Mahesh,Computer Networks,Dr. Srinivas Rao,Occupied,Network Security
+LAB005,IoT Lab,Academic Block D,2,35,35,Yes,Yes,Mr. Kiran,IoT Systems,Dr. Prasad Naidu,Available,Embedded Systems
+LAB006,Cloud Computing Lab,Academic Block B,2,40,40,Yes,Yes,Mr. Naresh,Cloud Computing,Dr. Ramesh Kumar,Available,AWS Fundamentals
+LAB007,Cyber Security Lab,Academic Block C,2,45,45,Yes,Yes,Mr. Venkatesh,Cyber Security,Dr. Lakshmi Priya,Occupied,Ethical Hacking
+LAB008,Data Science Lab,Academic Block A,2,50,50,Yes,Yes,Ms. Sneha,Data Analytics,Dr. Ramesh Kumar,Occupied,Machine Learning
+LAB009,Robotics Lab,Academic Block D,2,30,30,Yes,Yes,Mr. Vinay,Robotics,Dr. Manoj Varma,Available,Automation
+LAB010,Electronics Lab,Academic Block C,2,40,40,Yes,Yes,Mr. Prakash,Digital Electronics,Dr. Prasad Naidu,Occupied,Microprocessors

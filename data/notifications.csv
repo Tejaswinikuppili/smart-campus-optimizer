@@ -1,0 +1,11 @@
+ Notification_ID,Date,Time,Category,Priority,Title,Message,Target_Audience,Status
+NOT001,2026-07-20,09:00,Examination,High,Internal Examinations,Internal examinations for 4th Year will begin from Monday.,Students,Active
+NOT002,2026-07-20,14:00,Meeting,Medium,Faculty Meeting,Faculty meeting scheduled at Seminar Hall at 2:00 PM.,Faculty,Active
+NOT003,2026-07-21,08:30,Maintenance,Medium,Lab Maintenance,Networking Lab will be under maintenance from 10:00 AM to 1:00 PM.,All,Active
+NOT004,2026-07-21,11:00,Attendance,High,Low Attendance Alert,Students with attendance below 75% must meet their faculty advisor.,Students,Active
+NOT005,2026-07-22,10:00,Placement,High,Placement Drive,TCS placement drive will be conducted in Seminar Hall.,Students,Active
+NOT006,2026-07-22,13:00,Workshop,Medium,AI Workshop,Hands-on AI & Machine Learning workshop in AI Lab.,Students,Active
+NOT007,2026-07-23,09:30,Seminar,Low,Guest Lecture,Guest lecture on Data Science by industry experts.,All,Active
+NOT008,2026-07-23,15:00,Resource,Medium,Room Booking,Seminar Hall has been booked for the Innovation Club event.,Faculty,Active
+NOT009,2026-07-24,10:00,Library,Low,Library Notice,New AI and Data Science books are now available in the library.,Students,Active
+NOT010,2026-07-24,16:00,Holiday,High,Holiday Notice,College will remain closed on Saturday due to a public holiday.,All,Active

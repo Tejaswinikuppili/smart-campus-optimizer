@@ -1,0 +1,16 @@
+Room_ID,Room_No,Building,Floor,Capacity,Projector,AC,Type,Status,Current_Class,Next_Class
+R001,A101,Academic Block A,1,60,Yes,Yes,Classroom,Available,None,Machine Learning
+R002,A102,Academic Block A,1,60,Yes,Yes,Classroom,Available,None,Operating Systems
+R003,A103,Academic Block A,1,60,Yes,No,Classroom,Occupied,DBMS,Python Programming
+R004,A201,Academic Block A,2,120,Yes,Yes,Seminar Hall,Available,None,Seminar
+R005,A202,Academic Block A,2,80,Yes,Yes,Classroom,Occupied,Software Engineering,Artificial Intelligence
+R006,B101,Academic Block B,1,50,Yes,No,Classroom,Available,None,Computer Networks
+R007,B102,Academic Block B,1,50,Yes,Yes,Classroom,Occupied,Machine Learning,Data Mining
+R008,B201,Academic Block B,2,70,Yes,Yes,Classroom,Available,None,Cloud Computing
+R009,C101,Academic Block C,1,45,Yes,Yes,Lab,Occupied,Python Lab,AI Lab
+R010,C102,Academic Block C,1,45,Yes,Yes,Lab,Available,None,DBMS Lab
+R011,C103,Academic Block C,1,45,Yes,Yes,Lab,Occupied,Networking Lab,IoT Lab
+R012,D101,Academic Block D,1,40,Yes,No,Lab,Available,None,Embedded Systems
+R013,D102,Academic Block D,1,40,Yes,Yes,Lab,Occupied,Deep Learning Lab,Computer Vision
+R014,E101,Admin Block,1,25,Yes,Yes,Meeting Room,Available,None,Faculty Meeting
+R015,E102,Admin Block,1,30,Yes,Yes,Conference Hall,Occupied,Academic Council Meeting,None

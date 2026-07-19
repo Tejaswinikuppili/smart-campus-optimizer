@@ -1,0 +1,11 @@
+Faculty_ID,Faculty_Name,Department,Designation,Qualification,Experience,Subject,Email,Phone,Cabin,Today's_Classes,Workload,Availability
+FAC001,Dr. Ramesh Kumar,CSD,Professor,PhD Data Science,12 Years,Machine Learning,ramesh@scit.edu,9876500001,A101,3,18 Hours,Available
+FAC002,Dr. Kavitha Devi,CSD,Associate Professor,PhD AI,10 Years,Artificial Intelligence,kavitha@scit.edu,9876500002,A102,2,16 Hours,Available
+FAC003,Dr. Srinivas Rao,CSE,Professor,PhD Computer Science,15 Years,Operating Systems,srinivas@scit.edu,9876500003,B101,4,20 Hours,Busy
+FAC004,Dr. Anitha Sharma,AIML,Assistant Professor,M.Tech AI,6 Years,Deep Learning,anitha@scit.edu,9876500004,B102,3,15 Hours,Available
+FAC005,Dr. Prasad Naidu,ECE,Professor,PhD Electronics,18 Years,Digital Electronics,prasad@scit.edu,9876500005,C101,2,14 Hours,Busy
+FAC006,Dr. Lakshmi Priya,EEE,Associate Professor,M.Tech Power Systems,11 Years,Electrical Machines,lakshmi@scit.edu,9876500006,C102,3,17 Hours,Available
+FAC007,Dr. Manoj Varma,MECH,Professor,PhD Mechanical,20 Years,Thermodynamics,manoj@scit.edu,9876500007,D101,2,16 Hours,Available
+FAC008,Dr. Sunitha Rao,CIVIL,Assistant Professor,M.Tech Structures,8 Years,Structural Engineering,sunitha@scit.edu,9876500008,D102,3,15 Hours,Busy
+FAC009,Dr. Vivek Sharma,MBA,Professor,PhD Management,14 Years,Marketing Management,vivek@scit.edu,9876500009,E101,2,12 Hours,Available
+FAC010,Dr. Sandeep Reddy,CSE,Associate Professor,M.Tech CSE,9 Years,DBMS,sandeep@scit.edu,9876500010,B103,3,18 Hours,Available

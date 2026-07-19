@@ -1,0 +1,36 @@
+Day,Start_Time,End_Time,Department,Year,Semester,Section,Subject,Faculty,Room,Lab,Status
+Monday,09:00,10:00,CSD,4,7,A,Machine Learning,Dr. Ramesh Kumar,A101,,Scheduled
+Monday,10:00,11:00,CSD,4,7,A,Python Programming,Dr. Kavitha Devi,C101,Python Lab,Scheduled
+Monday,11:00,12:00,CSE,4,7,B,Operating Systems,Dr. Srinivas Rao,A102,,Scheduled
+Monday,01:00,02:00,AIML,4,7,A,Deep Learning,Dr. Anitha Sharma,D102,AI Lab,Scheduled
+Monday,02:00,03:00,ECE,4,7,A,Digital Electronics,Dr. Prasad Naidu,B101,,Scheduled
+
+Tuesday,09:00,10:00,CSD,4,7,A,Artificial Intelligence,Dr. Kavitha Devi,A103,,Scheduled
+Tuesday,10:00,11:00,CSE,4,7,B,DBMS,Dr. Sandeep Reddy,C102,DBMS Lab,Scheduled
+Tuesday,11:00,12:00,AIML,4,7,A,Computer Vision,Dr. Anitha Sharma,D102,AI Lab,Scheduled
+Tuesday,01:00,02:00,EEE,4,7,A,Electrical Machines,Dr. Lakshmi Priya,C101,,Scheduled
+Tuesday,02:00,03:00,MECH,4,7,A,Thermodynamics,Dr. Manoj Varma,B102,,Scheduled
+
+Wednesday,09:00,10:00,CSD,4,7,A,Data Mining,Dr. Ramesh Kumar,A201,,Scheduled
+Wednesday,10:00,11:00,CSE,4,7,B,Computer Networks,Dr. Srinivas Rao,B201,,Scheduled
+Wednesday,11:00,12:00,AIML,4,7,A,Python Lab,Dr. Anitha Sharma,C101,Python Lab,Scheduled
+Wednesday,01:00,02:00,ECE,4,7,A,Embedded Systems,Dr. Prasad Naidu,D101,Embedded Lab,Scheduled
+Wednesday,02:00,03:00,CSD,4,7,A,Software Engineering,Dr. Kavitha Devi,A202,,Scheduled
+
+Thursday,09:00,10:00,CSE,4,7,B,Cloud Computing,Dr. Sandeep Reddy,B201,,Scheduled
+Thursday,10:00,11:00,CSD,4,7,A,AI Lab,Dr. Ramesh Kumar,D102,AI Lab,Scheduled
+Thursday,11:00,12:00,EEE,4,7,A,Power Systems,Dr. Lakshmi Priya,C102,,Scheduled
+Thursday,01:00,02:00,CSD,4,7,A,Data Visualization,Dr. Kavitha Devi,A101,,Scheduled
+Thursday,02:00,03:00,ECE,4,7,A,Microprocessors,Dr. Prasad Naidu,B101,,Scheduled
+
+Friday,09:00,10:00,CSD,4,7,A,Project Review,Dr. Kavitha Devi,E101,,Scheduled
+Friday,10:00,11:00,AIML,4,7,A,Machine Learning Lab,Dr. Anitha Sharma,D102,AI Lab,Scheduled
+Friday,11:00,12:00,CSE,4,7,B,Software Engineering,Dr. Srinivas Rao,A102,,Scheduled
+Friday,01:00,02:00,ECE,4,7,A,Microprocessors,Dr. Prasad Naidu,B101,,Scheduled
+Friday,02:00,03:00,EEE,4,7,A,Power Electronics,Dr. Lakshmi Priya,C102,,Scheduled
+
+Saturday,09:00,10:00,CSD,4,7,A,Capstone Project Review,Dr. Ramesh Kumar,A201,,Scheduled
+Saturday,10:00,11:00,CSE,4,7,B,Computer Networks Lab,Dr. Sandeep Reddy,C101,Networking Lab,Scheduled
+Saturday,11:00,12:00,AIML,4,7,A,NLP Lab,Dr. Anitha Sharma,D102,AI Lab,Scheduled
+Saturday,01:00,02:00,ECE,4,7,A,IoT Lab,Dr. Prasad Naidu,D101,IoT Lab,Scheduled
+Saturday,02:00,03:00,CSD,4,7,A,Industry Expert Seminar,Dr. Kavitha Devi,E101,,Scheduled
